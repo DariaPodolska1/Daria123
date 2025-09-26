@@ -27,6 +27,9 @@ int main()
         outFile2 << Arr[i]<< "\n";
         cout << Arr[i] << "\n";
     }
+
+    cout << "Файл перезаписано успішно!";
+
     return 0;
 }
 
